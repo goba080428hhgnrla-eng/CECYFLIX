@@ -11,7 +11,7 @@ function App() {
 
   // Cargar películas desde MongoDB
   useEffect(() => {
-    fetch('/api/peliculas')
+    fetch('https://cecyflix-w265.onrender.com/api/peliculas')
       .then((res) => res.json())
       .then((data) => {
         setPeliculas(data);
@@ -47,7 +47,7 @@ function App() {
 
     try {
 
-      const response = await fetch('/api/recomendaciones', {
+      const response = await fetch('https://cecyflix-w265.onrender.com/api/recomendaciones', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
